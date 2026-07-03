@@ -11,16 +11,16 @@ const client = new Client({
 });
 
 const replies = [
-    "You called? 👀",
+    "ping dherai vayena rw!👀",
     "What's up? 😎",
-    "I'm here!",
+    "ek choti vaneko bujhdaina? 😤",
     "Need something?",
-    "Don't spam me. 😤"
+    "spam nahan nw radi"
 ];
 
 let lastReply = -1;
 
-client.once("clientReady", () => {
+client.once("ready", () => {
     console.log(`Logged in as ${client.user.tag}`);
 });
 
