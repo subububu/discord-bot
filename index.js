@@ -15,4 +15,4 @@ require("./events/ready")(client);
 require("./events/messageCreate")(client);
 require("./events/interactionCreate")(client);
 require("./commandHandler")(client);
-client.login(process.env.TOKEN);
+client.login(process.env.DISCORD_TOKEN);
